@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="fairgradient.ai — Build models that hold up in production.">
+  <title>fairgradient.ai</title>
+  <!-- Paper panel -->
+  <rect x="0.5" y="0.5" width="1279" height="339" rx="16" fill="#F9FAFB" stroke="#E5E7EB"/>
+
+  <!-- Hero mark: layered gradient-descent curve converging to a minimum -->
+  <g fill="none" stroke="#3A6098" stroke-linecap="round">
+    <path d="M 772 107 C 772 232 840 252 1150 252" stroke-width="3"   opacity="0.15"/>
+    <path d="M 764 99  C 764 234 832 252 1150 252" stroke-width="4"   opacity="0.26"/>
+    <path d="M 756 92  C 756 236 824 252 1150 252" stroke-width="5"   opacity="0.42"/>
+    <path d="M 748 86  C 748 238 816 252 1150 252" stroke-width="7.5"/>
+  </g>
+  <circle cx="1178" cy="252" r="6.5" fill="#3A6098"/>
+
+  <!-- Eyebrow -->
+  <text x="64" y="104" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="2.4" fill="#6B7077">ML ENGINEERING · AI SYSTEMS ADVISORY</text>
+
+  <!-- Wordmark -->
+  <text x="62" y="170" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="58" font-weight="600" letter-spacing="-2" fill="#0E1014">fairgradient.ai</text>
+
+  <!-- Accent rule -->
+  <rect x="64" y="192" width="36" height="3" rx="1.5" fill="#3A6098"/>
+
+  <!-- Tagline -->
+  <text x="64" y="236" font-family="'Source Serif 4',Georgia,serif" font-size="23" fill="#3D4149">Build models that hold up in production.</text>
+
+  <!-- Sub-line -->
+  <text x="64" y="272" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.5" letter-spacing="0.4" fill="#6B7077">Design · Evaluation · Scaling · Responsible deployment</text>
+</svg>
